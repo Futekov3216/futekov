@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Waypin Privacy Policy · Futekov Studios</title>
-<meta name="description" content="How the Waypin app handles your data: your spots, jobs, notes and location stay on your phone.">
+<meta name="description" content="How the Waypin app handles your data: no account, nothing sent to us, and which outside services get what.">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <!-- Public URL: https://futekovstudios.com/waypin/privacy/ (Google Play → App content → Privacy policy).
@@ -34,53 +34,87 @@
 <h1>Waypin Privacy Policy</h1>
 <p class="date">Effective date: 2 December 2026</p>
 
-<p>Waypin is an Android app by Futekov Studios. It lets you pin a place, write down what needs doing there, and get a reminder when you arrive. This policy explains what information the app uses and where it goes.</p>
+<p>Waypin is an Android app by Futekov Studios. You pin a place, write what needs doing there, and get a reminder
+when you arrive. <strong>Contact:</strong> for anything about your data, use the developer email on Waypin's
+Google Play page.</p>
 
-<p class="promise"><strong>In short:</strong> your spots, jobs, notes and location stay on your phone. Waypin has no account, no ads and no analytics, and we (Futekov Studios) never receive your data.</p>
+<div class="promise"><strong>In short:</strong>
+<ul style="margin:6px 0 0">
+  <li>Waypin has no account and no server of ours. Your spots, jobs, notes and location are not sent to us.</li>
+  <li>Everything you save stays on your phone.</li>
+  <li>Some features use outside services (the map, address search, navigation). They receive only what they need, as
+    described below.</li>
+  <li>No ads, no analytics, and we never sell data.</li>
+</ul></div>
 
-<h2>Information stored on your phone</h2>
-<p>Waypin saves the spots you create on your phone: their names, coordinates, alert radius, notes, job checklists, completion history, and your app settings. This data is not sent to us. Waypin has no account system and no cloud sync.</p>
+<h2>What stays on your phone</h2>
+<p>The spots you save (name, address, position, alert distance), their jobs and notes, finished-work history and
+your settings are stored only in the app on your phone. We can't see them.</p>
+<p>If Android backup is turned on for your phone, Android may include Waypin's data in your phone's backup to your
+Google account, under Google's terms. You control this in your phone's settings.</p>
 
 <h2>Location</h2>
+<p>Waypin uses your phone's location to show where you are on the map, sort spots by distance, pin the place where
+you stand, and remind you when you arrive at a spot.</p>
+<p><strong>In the background:</strong> if you agree, Waypin collects location data to enable arrival pop-ups and leave
+reminders at your saved spots, even when the app is closed or not in use. For this, Waypin gives Android the spots
+you saved, and Android's geofencing (part of Google Play services on your phone) tells the app when you reach or
+leave one. Your location is not sent to us and is not used for ads.</p>
+<p>You can allow or remove location access, including "Allow all the time", at any time in Android Settings → Apps →
+Waypin → Permissions. Without it, the map and the app still work, but alerts can't reach you.</p>
+
+<h2>When information leaves your phone</h2>
+<p>Only for the features below, only when you use them, and never to us:</p>
 <ul>
-  <li><strong>While you use the app:</strong> Waypin uses your precise location to show where you are on the map, sort spots by distance, and let you pin the place where you stand.</li>
-  <li><strong>With the app closed (optional):</strong> if you turn on alerts with the app closed and allow location “all the time”, Waypin uses Android's geofencing to notice when you arrive at or leave a spot you saved, even when the app is closed or the phone is locked. This is used only to show those reminders.</li>
+  <li><strong>The map (OpenFreeMap).</strong> To draw the map, the app downloads map tiles for the area on screen from
+    <a rel="noopener" href="https://openfreemap.org">OpenFreeMap</a>. The tile requests show which area you are looking at; while the map
+    follows your position, that is roughly where you are. Like any web request, they include your IP address.</li>
+  <li><strong>Address search (Photon by komoot).</strong> When you search for an address, the text you type and your
+    approximate position (so that places near you come first) are sent to
+    <a rel="noopener" href="https://photon.komoot.io">Photon</a>, a search service for OpenStreetMap data run by komoot.</li>
+  <li><strong>The address of a pin (Photon).</strong> When you pin a place, its position is sent to Photon to find its
+    street address. If you pin the place where you stand, that is your current position.</li>
+  <li><strong>Navigate (Google Maps).</strong> When you tap Navigate, the spot's position is handed to Google Maps to plan
+    the route, under <a rel="noopener" href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+  <li><strong>Alerts with the app closed (Google Play services).</strong> Geofencing runs on your phone through Google Play
+    services, under <a rel="noopener" href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
 </ul>
-<p>Your location is checked on the phone and is not sent to us or stored as a history. You can deny or remove location permission at any time in Android Settings; arrival and leave alerts then stop working.</p>
+<p>These providers handle the requests under their own terms and privacy policies. We don't receive, store or combine
+this information, and we have no access to it.</p>
 
 <h2>Notifications</h2>
-<p>If you allow notifications, Waypin uses them to show your arrival and leave reminders. You can turn them off in Android Settings.</p>
+<p>If you allow notifications, Waypin shows its reminders on your phone. They are created on the phone; nothing is
+sent to a server to deliver them.</p>
 
-<h2>Online services the app uses</h2>
-<p>Some features need the internet. When you use them, your phone contacts these services directly, and they receive standard technical information such as your IP address:</p>
-<ul>
-  <li><strong>Map tiles from <a href="https://openfreemap.org/" rel="noopener">OpenFreeMap</a>.</strong> The requests include which part of the map is shown. While the map follows you, the tiles loaded can roughly reveal the area you are in.</li>
-  <li><strong>Address search through <a href="https://photon.komoot.io/" rel="noopener">Photon</a> (OpenStreetMap data).</strong> The text you type in the search box is sent to find matching places.</li>
-  <li><strong>Navigation in Google Maps.</strong> If you tap Navigate, the spot's coordinates are passed to the Google Maps app, which handles them under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</li>
-</ul>
-<p>These services handle this information under their own policies. Waypin does not send them your spot names, notes or jobs.</p>
+<h2>What we don't do</h2>
+<p>No account or sign-in, no ads, no advertising ID, no analytics or tracking, no contacts, no photos, and no sale or
+sharing of your data with anyone.</p>
 
-<h2>Sharing and sale</h2>
-<p>We do not sell your personal information, and we do not receive or share your spots, notes, jobs or location. Information leaves your phone only through the services listed above, when you use those features.</p>
+<h2>Why, and on what legal basis</h2>
+<p>We (the developer) don't receive your personal data. The requests to the services above are needed to provide the
+map, search, address and navigation features you use (GDPR Art. 6(1)(f), legitimate interest in making those
+features work; navigation and search only run when you ask for them).</p>
 
 <h2>Keeping and deleting your data</h2>
-<p>Your data stays on your phone until you delete it. You can delete single spots, or all of them at once in Settings, under Data. Uninstalling Waypin removes its data from the phone. If Android backup is turned on for your Google account, Android may keep a copy of the app's data in that backup, which you control in your phone's backup settings.</p>
-
-<h2>Security</h2>
-<p>Your data is protected by your phone's own security. Keep your phone protected with a screen lock. No storage method is completely secure.</p>
-
-<h2>Children</h2>
-<p>Waypin is not directed to children and does not knowingly collect personal information from children.</p>
+<ul>
+  <li>Delete a spot: open it and delete it.</li>
+  <li>Delete everything: Settings → Stored on this device → Clear.</li>
+  <li>Uninstalling Waypin removes all its data from the phone (a phone backup may keep a copy until it is replaced).</li>
+</ul>
+<p>We hold no copy, so there is nothing for us to delete or export on our side.</p>
 
 <h2>Your rights</h2>
-<p>Because your Waypin data stays on your phone and we never receive it, you can view, change, export or delete it yourself in the app at any time. If you have a question about your data, contact us.</p>
+<p>Under the GDPR and similar laws you can ask about, correct or delete your personal data, object to its use, and
+complain to your national data protection authority. Because Waypin keeps your data only on your phone, you can see,
+change and delete it yourself in the app. For requests about map, search or navigation requests, contact the provider
+named above, or contact us and we will help.</p>
 
-<h2>Changes to this policy</h2>
-<p>If Waypin starts handling data differently (for example optional sign-in, purchases or Gemini features), we will update this page before that version is released and change the effective date above.</p>
+<h2>Children</h2>
+<p>Waypin is a work tool made for adults. It is not directed at children under 13.</p>
 
-<h2>Contact</h2>
-<p>Futekov Studios. For anything about your data, use the developer email on Waypin's Google Play page.</p>
-
+<h2>Changes</h2>
+<p>If Waypin changes what leaves your phone (for example an optional Google sign-in or paid features), we will update
+this page before that version is released and change the date at the top.</p>
 <footer>© Futekov Studios · <a href="/">futekovstudios.com</a></footer>
 </main>
 </body>
